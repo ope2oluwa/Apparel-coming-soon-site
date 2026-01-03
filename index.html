@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Base Apparel Coming Soon Page</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="min-h-screen text-[hsl(0,36%,70%)] font-[300]">
+    <div
+      class="main-wrapper lg:grid lg:grid-cols-[60fr_40fr] min-h-screen lg:max-w-none"
+    >
+      <div class="content-wrapper lg:order-1 lg:flex lg:flex-col">
+        <header class="logo-section p-8 py-8 md:pl-20">
+          <img src="images/logo.svg" alt="Base Apparel Logo" />
+        </header>
+        <div class="hero-image-mobile lg:hidden">
+          <img
+            src="images/hero-mobile.jpg"
+            alt="woman wearing fashion glasses"
+            class="w-full"
+          />
+        </div>
+        <main
+          class="content-section text-center px-6 py-16 text-center lg:p-36 lg:text-left lg:flex lg:flex-col lg:justify-center lg:items-start lg:grow"
+        >
+          <h1
+            class="main-heading text-6xl uppercase tracking-widest leading-tight mb-3"
+          >
+            WE'RE
+            <span class="accent-text text-[#333] font-[600]">COMING SOON</span>
+          </h1>
+          <div class="body-text mb-10 text-md leading loose font-[400]">
+            Hello fellow shoppers! We're currently building our new fashion
+            store. Add your email below to stay up-to-date with announcements
+            and our launch deals.
+          </div>
+          <form
+            action="emailForm"
+            class="email-form flex items-center mb-16 relative w-full"
+            id="notifyForm"
+          >
+            <input
+              type="email"
+              name=""
+              id="emailInput"
+              placeholder="Email Address"
+              class="w-full py-3 pl-6 pr-20 rounded-full border border-[hsl(0,36%,70%)] placeholder-[hsl(0,36%,70%)] bg-inherit focus:outline-none " 
+            />
+            <button
+              type="submit"
+              id="submitBtn"
+              class="absolute right-0 h-full px-8 rounded-full flex items-center justify-center shadow-xl pointer bg-[linear-gradient(135deg,hsl(0,80%,86%),hsl(0,74%,74%))] hover:opacity-75 transition-opacity "
+            >
+              <img src="images/icon-arrow.svg" alt="Submit Arrow" />
+            </button>
+            <small
+              id="errorMsg"
+              class="error-message hidden absolute bottom-0 top-14 ml-6 italic text-red-500"
+              >Please provide a valid email address</small
+            >
+          </form>
+        </main>
+      </div>
+      <div class="hero-image-desktop hidden lg:block lg:order-2">
+        <img
+          src="images/hero-desktop.jpg"
+          alt="woman wearing fashion glasses"
+          class="h-full w-full object-cover"
+        />
+      </div>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>

@@ -1,0 +1,12 @@
+body{
+    font-family: 'Josefin Sans', sans-serif ;
+    background: linear-gradient(hsl(0, 0%, 100%), hsl(0, 100%, 98%));
+}
+
+/* #submitBtn{
+    background: linear-gradient(hsl(0, 80%, 86%), hsl(0, 74%, 74%));
+    transition: background .55s ease-in-out;
+}
+#submitBtn:hover{
+   background: linear-gradient(hsl(0,74%,74%), hsl(0,76%,76%));
+} */
